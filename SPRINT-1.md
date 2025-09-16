@@ -1,7 +1,7 @@
 Trabajo realizado desde el 02 al 16 de septiembre de 2025
 
 
-## **Participantes:**
+# **Participantes:**
 
 * Zavala Mónica Natalia
 
@@ -13,7 +13,8 @@ Trabajo realizado desde el 02 al 16 de septiembre de 2025
 
 * Herrera Cristian Martín
 
-**Temas tratados**
+
+# **Temas tratados**
 
 **Inicio del Sprint 1**: 
 
@@ -31,13 +32,20 @@ Trabajo realizado desde el 02 al 16 de septiembre de 2025
 
 **Acuerdos**
 
-✅ US-01 – Acceso a panel de administración – Equipo de desarrollo – 02/09
-✅ US-02 – Registrar habitaciones – Equipo de desarrollo – 05/09
-✅ US-03 – Modificar habitaciones – Equipo de desarrollo – 06/09
-✅ US-04 – Eliminar habitaciones – Equipo de desarrollo – 09/09
-📊 US-05 – Registrar servicios adicionales – Equipo de desarrollo – 10/09
-📝 US-06 – Modificar servicios adicionales – Equipo de desarrollo – 14/09
-🎯 US-07 – Eliminar servicios adicionales – Equipo de desarrollo – /15/09
+✅ US-01 – Acceso a panel de administración – Equipo de desarrollo – 02/09.
+
+✅ US-02 – Registrar habitaciones – Equipo de desarrollo – 05/09.
+
+✅ US-03 – Modificar habitaciones – Equipo de desarrollo – 06/09.
+
+✅ US-04 – Eliminar habitaciones – Equipo de desarrollo – 09/09.
+
+📊 US-05 – Registrar servicios adicionales – Equipo de desarrollo – 10/09.
+
+📝 US-06 – Modificar servicios adicionales – Equipo de desarrollo – 14/09.
+
+🎯 US-07 – Eliminar servicios adicionales – Equipo de desarrollo – /15/09.
+
 
 **Compromisos**
 
