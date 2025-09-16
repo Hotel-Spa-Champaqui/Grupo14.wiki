@@ -2,11 +2,16 @@ Trabajo realizado desde el 02 al 16 de septiembre de 2025
 
 **Planificación del Sprint**
 **Participantes:**
-Zavala Mónica Natalia
-Palomeque Agustín Nicolás
-López Alejandra Elizabeth
-Sánchez Ezequiel Hugo
-Herrera Cristian Martín
+
+* Zavala Mónica Natalia
+
+* Palomeque Agustín Nicolás
+
+* López Alejandra Elizabeth
+
+* Sánchez Ezequiel Hugo
+
+* Herrera Cristian Martín
 
 **Temas tratados**
 
@@ -24,7 +29,7 @@ Herrera Cristian Martín
 
 * Identificación de posibles inconvenientes (ajustes de integración en GitHub, pruebas locales).
 
-Acuerdos
+**Acuerdos**
 
 ✅ US-01 – Acceso a panel de administración – Equipo de desarrollo – 02/09
 ✅ US-02 – Registrar habitaciones – Equipo de desarrollo – 05/09
