@@ -1,22 +1,22 @@
-Acta de reunión – Sprint 0
+## **Acta de reunión – Sprint 0**
 
-Proyecto Integrador: Hotel Champaquí
+Proyecto Integrador: Hotel & Spa Champaquí
 
-Temas tratados
+**Temas tratados**
 
-Presentación del Sprint 0: revisión de objetivos, entregables esperados y fechas.
+ * Presentación del Sprint 0: revisión de objetivos, entregables esperados y fechas.
 
-Análisis de User Stories iniciales (Administrador, Cliente, Personal de Recepción).
+ * Análisis de User Stories iniciales (Administrador, Cliente, Personal de Recepción).
 
-Desglose de tareas técnicas (TK-01 a TK-06) vinculadas a documentación y organización.
+ * Desglose de tareas técnicas (TK-01 a TK-06) vinculadas a documentación y organización.
 
-Reparto de tareas según roles (Product Owner, Scrum Master, Development Team).
+ * Reparto de tareas según roles (Product Owner, Scrum Master, Development Team).
 
-Definición de criterios de aceptación para los entregables de Sprint 0.
+ * Definición de criterios de aceptación para los entregables de Sprint 0.
 
-Establecimiento del calendario: inicio 11/08/2025 – cierre 24/08/2025.
+ * Establecimiento del calendario: inicio 11/08/2025 – cierre 24/08/2025.
 
-Definición de herramientas: GitHub (repositorio + Kanban), Figma/Canva para diagramas, y canales de comunicación.
+ * Definición de herramientas: GitHub (repositorio + Kanban), Figma/Canva para diagramas, y canales de comunicación.
 
 Acuerdos
 
@@ -27,7 +27,7 @@ Acuerdos
 📝 TK-05 – Subir documentos a repositorio GitHub – Todo el equipo – 15/08
 🎯 TK-06 – Configurar Kanban inicial en GitHub – Scrum Master + Equipo – 16/08
 
-Compromisos
+**Compromisos**
 
 Comunicación diaria por WhatsApp a las 20:00 hs.
 
