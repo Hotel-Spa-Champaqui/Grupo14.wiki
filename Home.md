@@ -1,5 +1,5 @@
 
-### 📚 Wiki del Proyecto: Página Web para Hotel
+### 📚 Bienvenidos a nuestra Wiki de Proyecto Integrador 1: Página Web para Hotel & Spa Champaquí
 
 ## 🧭 Índice
 - [Resumen del proyecto](#resumen-del-proyecto)
